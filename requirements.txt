@@ -1,0 +1,21 @@
+tiktoken>=0.5.1
+numpy>=1.24.0
+chromadb>=0.4.22
+openai>=1.0.0
+python-dotenv>=1.0.0
+azure-ai-agents>=1.0.0
+azure-identity>=1.15.0
+azure-ai-inference
+azure-storage-blob>=12.0.0
+promptflow
+promptflow-tools
+bs4
+azure-cognitiveservices-speech>=1.40.0
+
+# Tracing (required)
+opentelemetry-api>=1.24.0
+opentelemetry-sdk>=1.24.0
+opentelemetry-exporter-otlp>=1.24.0
+azure-core-tracing-opentelemetry>=1.0.0b10
+
+
